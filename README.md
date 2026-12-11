@@ -1,6 +1,6 @@
 # USGS MCS country production and reserves / USGS MCS 国家产量与储量
 
-**DOI: pending Zenodo registration / 待 Zenodo 登记。** No repository, release or DOI has been created by this delivery.
+**DOI:** assigned by Zenodo at the first release / 首次发版时由 Zenodo 分配。
 
 ## English
 

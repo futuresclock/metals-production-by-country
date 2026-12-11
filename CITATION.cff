@@ -1,10 +1,11 @@
 cff-version: 1.2.0
 type: dataset
-message: "Cite MetalsGoWhere, the selected release, and the original USGS chapter. DOI pending registration."
+message: "Cite this dataset (Zenodo DOI once registered) and the original USGS chapter."
 title: "USGS MCS country production and reserves / USGS MCS 国家产量与储量"
 authors:
-  - name: MetalsGoWhere
-url: "https://metalsgowhere.com/atlas/en/sources/#open-usgs-dataset"
+  - family-names: Wang
+    given-names: Bruce
+url: "https://github.com/futuresclock/metals-production-by-country"
 abstract: "Public-domain USGS country production and reserves, with separate smelter capacity and world production references; original units, estimates, missing values and provenance retained."
 keywords:
   - USGS
