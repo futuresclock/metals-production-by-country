@@ -1,0 +1,112 @@
+{
+  "schema": "mgw-open-usgs-v1",
+  "title": "USGS Mineral Commodity Summaries 2026",
+  "mcs_edition": "2026-02",
+  "checked_on": "2026-10-21",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "upstream_rights": "USGS-authored statistics: U.S. public domain; third-party material excluded.",
+  "sources": {
+    "aluminium": {
+      "chapter": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-aluminum.pdf",
+      "printed_page": 41,
+      "pdf_page": 45,
+      "notes": [
+        "Brazil, India, Malaysia and Norway 2024 smelter production are estimates (e).",
+        "Yearend capacity is not production; see production-vs-capacity."
+      ],
+      "unit": "thousand metric tons, primary aluminum (smelter production)"
+    },
+    "copper": {
+      "chapter": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+      "printed_page": 73,
+      "pdf_page": 77,
+      "notes": [
+        "Australia reserves footnote 7: JORC-compliant or equivalent reserves were 27 million tons."
+      ],
+      "unit": "thousand metric tons, copper content"
+    },
+    "iron-ore": {
+      "chapter": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-ore.pdf",
+      "printed_page": 101,
+      "pdf_page": null,
+      "notes": [
+        "Chile, Iran, Russia, South Africa, Sweden and Turkey 2024 values are estimates (e).",
+        "Australia reserves footnote 6 and Ukraine footnote 7 (basis differs)."
+      ],
+      "unit": "thousand metric tons (usable ore; iron content); reserves in million metric tons"
+    },
+    "lead": {
+      "chapter": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lead.pdf",
+      "printed_page": 115,
+      "pdf_page": 119,
+      "notes": [
+        "Australia, India, Iran, Tajikistan and Turkey 2024 are estimates (e).",
+        "Australia reserves carry footnote 7 (JORC basis differs)."
+      ],
+      "unit": "thousand metric tons, lead content"
+    },
+    "lithium": {
+      "chapter": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lithium.pdf",
+      "printed_page": null,
+      "pdf_page": null,
+      "notes": [
+        "Whole mine-production column is estimated (header e). World total excludes U.S. production (footnote 8; W = withheld).",
+        "Argentina and Chile carry footnote 5; Australia reserves footnote 6 (JORC basis differs)."
+      ],
+      "unit": "metric tons, lithium content"
+    },
+    "nickel": {
+      "chapter": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nickel.pdf",
+      "printed_page": 133,
+      "pdf_page": 137,
+      "notes": [
+        "China 2024 is an estimate (e).",
+        "Australia reserves footnote 9: JORC-compliant or equivalent reserves were 11 million tons.",
+        "New Caledonia is an overseas territory of France."
+      ],
+      "unit": "metric tons, nickel content"
+    },
+    "tin": {
+      "chapter": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tin.pdf",
+      "printed_page": 195,
+      "pdf_page": 199,
+      "notes": [
+        "Burma, China, Congo (Kinshasa), Indonesia, Nigeria, Rwanda and Vietnam 2024 are estimates (e)."
+      ],
+      "unit": "metric tons, tin content"
+    },
+    "zinc": {
+      "chapter": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-zinc.pdf",
+      "printed_page": 213,
+      "pdf_page": 217,
+      "notes": [
+        "India, Kazakhstan and Russia 2024 are estimates (e)."
+      ],
+      "unit": "thousand metric tons, zinc content"
+    },
+    "cobalt": {
+      "chapter": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-cobalt.pdf",
+      "unit": "metric tons, cobalt content",
+      "notes": [],
+      "transcribed_on": "2026-10-23"
+    }
+  },
+  "inputs": [
+    {
+      "path": "atlas_public_site/usgs_mcs_tables.json",
+      "sha256": "c26b831c2fa6abbc48fecca28b1c8bc1c22b39ca01cd195a516ef90d4959eb33"
+    },
+    {
+      "path": "supply_watch/policy.json",
+      "sha256": "c3a3074eb8f73e2407a012d4a0b3d77a0dc8c228d2b0dd431ce83b8633574a15"
+    },
+    {
+      "path": "supply_watch/denominators_extra.json",
+      "sha256": "e36f6fbd01fce7f735b352dce7f89452fff598826571f70d908880c6158e5255"
+    }
+  ],
+  "reserves_year": "No annual flow year; use mcs_edition for the reported reserve stock.",
+  "estimated_flag": "True only for explicit e headers or estimate notes; false is not a guarantee of exactness.",
+  "world_note": "World totals are rounded; lithium production excludes the United States. Other countries are aggregates.",
+  "denominators_note": "Only the world reference-year values displayed in Supply Watch; not a complete cobalt country table."
+}

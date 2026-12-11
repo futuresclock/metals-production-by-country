@@ -1,0 +1,13 @@
+{
+  "title": "USGS MCS country production and reserves / USGS MCS 国家产量与储量",
+  "upload_type": "dataset",
+  "description": "<p>Country statistics transcribed from USGS Mineral Commodity Summaries, retaining units, estimates, missing values, bounds and original chapter links. Smelter capacity and the world production references used in MetalsGoWhere Supply Watch are separate files. USGS-authored statistics are public domain; the compilation is CC BY 4.0. No company, project or exchange data.</p>",
+  "creators": [{"name": "MetalsGoWhere"}],
+  "keywords": ["USGS", "Mineral Commodity Summaries", "metals", "production", "reserves"],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "related_identifiers": [{
+    "identifier": "https://metalsgowhere.com/atlas/en/sources/#open-usgs-dataset",
+    "relation": "isSupplementTo"
+  }]
+}

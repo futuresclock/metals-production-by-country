@@ -1,0 +1,59 @@
+{
+  "schema": "mgw-open-usgs-manifest-v1",
+  "files": [
+    {
+      "path": "usgs-mcs-country-capacity.csv",
+      "bytes": 10991,
+      "sha256": "9823432c49e2990f8199c22cc4edf3e4aa7aba8845856ad12c58d93b9afc76e5",
+      "rows": 28
+    },
+    {
+      "path": "usgs-mcs-country-capacity.json",
+      "bytes": 18023,
+      "sha256": "4cb8b0d113320986627b9abc7c389733b3720e0b1995d0468cfb92ce6547a7dd",
+      "rows": 28
+    },
+    {
+      "path": "usgs-mcs-country-production.csv",
+      "bytes": 105321,
+      "sha256": "422e72958d80d4b6325a0775cf0141a2e4adb26b178cef8ed390304d41060114",
+      "rows": 310
+    },
+    {
+      "path": "usgs-mcs-country-production.json",
+      "bytes": 184763,
+      "sha256": "1b6c86b00e06d90823012b0871cf82b37d5f9263447d19742912734670622275",
+      "rows": 310
+    },
+    {
+      "path": "usgs-mcs-country-reserves.csv",
+      "bytes": 41959,
+      "sha256": "a6165e890e00639c387949607749e91431844a07e8e4b6f13e6aa76461923037",
+      "rows": 122
+    },
+    {
+      "path": "usgs-mcs-country-reserves.json",
+      "bytes": 73607,
+      "sha256": "5ce776043154fe8b2174090fb9f14abeb75d11e5c2cdbb17be4aff7ae8cc3c8c",
+      "rows": 122
+    },
+    {
+      "path": "usgs-mcs-metadata.json",
+      "bytes": 4529,
+      "sha256": "783c809988c2f711999e001c5a0a8aa76fc30cfc251909ea245e0eb50c820887",
+      "rows": null
+    },
+    {
+      "path": "usgs-mcs-supply-watch-denominators.csv",
+      "bytes": 1853,
+      "sha256": "e4ba64c3f4dd95ada13acb681e421be931d11403e9f2570d4dc160f3252dc935",
+      "rows": 6
+    },
+    {
+      "path": "usgs-mcs-supply-watch-denominators.json",
+      "bytes": 3287,
+      "sha256": "300ed4d6780d33bf2b03b62cb9d63ff415720eb8a2251e5c8589c0feacf7c1b7",
+      "rows": 6
+    }
+  ]
+}
